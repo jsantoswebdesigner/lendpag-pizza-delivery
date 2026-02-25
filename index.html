@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PizzaShop - A Melhor Pizzaria da Região</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="content">
+    <div class="logo">
+      <img src="img/pizza-23477_640.png" alt="Logo PizzaShop" />
+      <h3>PizzaShop</h3>
+    </div>
+
+    <nav>
+      <ul class="list-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobrenos">Sobre Nós</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#contatos">Contatos</a></li>
+        <li><a href="#"><img src="img/facebook.jpg" alt="Facebook" /></a></li>
+        <li><a href="#"><img src="img/instagram2.jpg" alt="Instagram" /></a></li>
+        <li><a href="#"><img src="img/gmail2.jpg" alt="Email" /></a></li>
+        <li><a href="#"><img src="img/wattsap3.jpg" alt="WhatsApp" /></a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-toggle">
+      <div class="one"></div>
+      <div class="two"></div>
+      <div class="three"></div>
+    </div>
+  </header>
+
+  <!-- Seção principal -->
+  <section class="first-section" id="home">
+    <div class="conteudo-principal">
+      <h1>Deixe seu dia mais saboroso!</h1>
+      <h2>As pizzas mais recheadas da região.</h2>
+      <div class="btn">
+        <button class="reservar">Reserve a sua!</button>
+        <button class="montar">Monte a sua!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre nós -->
+  <section class="sobre-nos" id="sobrenos">
+    <div class="main">
+      <div class="contentsobre">
+        <h2>Sobre Nós</h2>
+        <p>
+          Somos apaixonados por pizza! Com ingredientes frescos e receitas exclusivas,
+          oferecemos experiências únicas para nossos clientes. Venha conhecer!
+        </p>
+      </div>
+      <div class="img-cozinha">
+        <img src="img/pizza4.jpg" alt="Cozinha da pizzaria" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section class="cardapio" id="cardapio">
+    <h2>Cardápio</h2>
+    <div class="itens-cardapio">
+      <!-- Item de cardápio (exemplo) -->
+      <div>
+        <img src="img/pizza1.jpg" alt="Pizza de Frango" />
+        <div class="info">
+          <h3>Frango</h3>
+          <h4>6 fatias <span>R$ 35,00</span></h4>
+          <h4>8 fatias <span>R$ 45,00</span></h4>
+          <h4>12 fatias <span>R$ 55,00</span></h4>
+          <button class="pedir">Pedir agora</button>
+        </div>
+      </div>
+      <!-- Demais pizzas seguem o mesmo padrão -->
+      <!-- ... -->
+    </div>
+  </section>
+  
+  <section class="reservas" id="reservas">
+    <h2>Faça sua Reserva</h2>
+    <form id="formReserva">
+      <input type="text" name="nome" placeholder="Seu nome" required />
+      <input type="email" name="email" placeholder="Seu e-mail" required />
+      <input type="tel" name="telefone" placeholder="Telefone para contato" required />
+      <textarea name="mensagem" rows="4" placeholder="Mensagem ou pedido especial"></textarea>
+      <button type="submit" class="enviar">Enviar Reserva</button>
+    </form>
+  </section>
+  
+
+  <!-- Contatos -->
+  <section class="contatos" id="contatos">
+    <h3>Contatos</h3>
+    <div class="contatos-secao">
+      <div>
+        <i class="bi bi-telephone"></i>
+        <span>(84) 98105-4171</span>
+      </div>
+      <div>
+        <i class="bi bi-instagram"></i>
+        <span>@jsantoswebdesigner</span>
+      </div>
+      <div>
+        <i class="bi bi-envelope-fill"></i>
+        <span>jsantoswebdesigner@gmail.com</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <h4>Desenvolvido por I. T. IN ALL</h4>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="iscript.js"></script>
+</body>
+</html>
